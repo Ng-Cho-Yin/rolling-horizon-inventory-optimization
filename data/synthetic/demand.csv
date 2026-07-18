@@ -1,0 +1,9 @@
+day,sku,demand_node,confirmed,random_forecast,random_realized
+5,SKU_A,warehouse_a,17,0,0
+5,SKU_B,warehouse_a,5,0,0
+5,SKU_A,warehouse_b,5,0,0
+5,SKU_B,warehouse_b,17,0,0
+7,SKU_A,warehouse_a,0,1,1
+7,SKU_B,warehouse_a,0,1,1
+7,SKU_A,warehouse_b,0,1,1
+7,SKU_B,warehouse_b,0,1,1

@@ -1,0 +1,37 @@
+{
+  "dataset_type": "fully synthetic teaching example",
+  "planning_days": 8,
+  "locations": {
+    "warehouse_a": {
+      "kind": "internal",
+      "capacity_cbm": 20.0,
+      "daily_receiving_cbm": 10.0
+    },
+    "warehouse_b": {
+      "kind": "internal",
+      "capacity_cbm": 20.0,
+      "daily_receiving_cbm": 10.0
+    },
+    "external_storage": {
+      "kind": "external",
+      "capacity_cbm": 60.0,
+      "daily_receiving_cbm": 30.0
+    }
+  },
+  "internal_transfer_capacity_cbm_per_day": 6.0,
+  "external_retrieval_capacity_cbm_per_day": 10.0,
+  "costs": {
+    "collection_by_location": {
+      "warehouse_a": 10.0,
+      "warehouse_b": 10.0,
+      "external_storage": 9.0
+    },
+    "terminal_storage_per_container_day": 8.0,
+    "local_holding_per_cbm_day": 0.08,
+    "external_holding_per_cbm_day": 1.0,
+    "external_offload_per_container": 8.0,
+    "external_retrieval_per_cbm": 2.0,
+    "internal_transfer_per_cbm": 0.5,
+    "backlog_per_unit_day": 5.0
+  }
+}

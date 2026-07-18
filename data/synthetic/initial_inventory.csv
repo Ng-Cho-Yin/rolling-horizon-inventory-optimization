@@ -1,0 +1,7 @@
+sku,location,quantity
+SKU_A,warehouse_a,2
+SKU_B,warehouse_a,2
+SKU_A,warehouse_b,2
+SKU_B,warehouse_b,2
+SKU_A,external_storage,0
+SKU_B,external_storage,0

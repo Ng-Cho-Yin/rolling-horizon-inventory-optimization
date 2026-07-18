@@ -1,0 +1,17 @@
+policy,day,collections,backlog_units,solve_seconds,collection,terminal_storage,local_holding,external_holding,external_offloading,external_retrieval,internal_transfer,backlog,total
+One-day planning,1,,0.0,0.054954768000015974,0,0,0.64,0.0,0,0.0,0.0,0.0,0.64
+One-day planning,2,,0.0,0.013979465000033997,0,0,0.64,0.0,0,0.0,0.0,0.0,0.64
+One-day planning,3,,0.0,0.012691890000041894,0,0,0.64,0.0,0,0.0,0.0,0.0,0.64
+One-day planning,4,,0.0,0.012929355999972358,0,0,0.64,0.0,0,0.0,0.0,0.0,0.64
+One-day planning,5,"CONTAINER_01->warehouse_a, CONTAINER_03->warehouse_b",16.0,0.015796023999996578,20.0,16.0,0.0,0.0,0,0.0,0.0,80.0,116.0
+One-day planning,6,"CONTAINER_02->warehouse_a, CONTAINER_04->warehouse_b",0.0,0.014189497999950618,20.0,0,0.32,0.0,0,0.0,0.0,0.0,20.32
+One-day planning,7,,0.0,0.009601017000022694,0,0,0.0,0.0,0,0.0,0.0,0.0,0.0
+One-day planning,8,,0.0,0.009800856999959251,0,0,0.0,0.0,0,0.0,0.0,0.0,0.0
+5-day rolling horizon,1,,0.0,0.053650868999966406,0,0,0.64,0.0,0,0.0,0.0,0.0,0.64
+5-day rolling horizon,2,,0.0,0.019810911000035958,0,0,0.64,0.0,0,0.0,0.0,0.0,0.64
+5-day rolling horizon,3,,0.0,0.018005532999950447,0,0,0.64,0.0,0,0.0,0.0,0.0,0.64
+5-day rolling horizon,4,"CONTAINER_02->warehouse_a, CONTAINER_04->warehouse_b",0.0,0.017687086999899293,20.0,0,2.24,0.0,0,0.0,0.0,0.0,22.240000000000002
+5-day rolling horizon,5,"CONTAINER_01->warehouse_a, CONTAINER_03->warehouse_b",0.0,0.015700737999964076,20.0,0,0.32,0.0,0,0.0,0.0,0.0,20.32
+5-day rolling horizon,6,,0.0,0.010476506000031804,0,0,0.32,0.0,0,0.0,0.0,0.0,0.32
+5-day rolling horizon,7,,0.0,0.010518420999915179,0,0,0.0,0.0,0,0.0,0.0,0.0,0.0
+5-day rolling horizon,8,,0.0,0.010002284000051986,0,0,0.0,0.0,0,0.0,0.0,0.0,0.0
