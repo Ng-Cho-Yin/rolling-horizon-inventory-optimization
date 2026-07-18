@@ -1,28 +1,61 @@
 # Rolling-Horizon Multi-Node Inventory Optimisation
 
-This repository provides a compact and reproducible implementation of a
-rolling-horizon inventory and logistics optimisation method. It is intended as
-a public research demonstration for multi-SKU planning across an upstream cargo
-terminal, two internal warehouses, and an optional paid external-storage node.
+This repository accompanies an industry application developed by the Department
+of Industrial Engineering and Decision Analytics (IEDA) at The Hong Kong
+University of Science and Technology (HKUST). The work forms part of Theme-based
+Research Scheme Project T32-615/24-R. It demonstrates how Operations Research
+can translate a concrete enterprise logistics problem into a reproducible
+decision model.
 
-**Data statement.** Every input in this repository is synthetic. The repository
-contains no company data, company location names, contractual rates, operating
-capacities, internal parameters, or production code. The numerical results are
+## Project and industry partner
+
+[The Hong Kong and China Gas Company Limited (Towngas)](https://www.towngas.com/en/About-Us)
+was founded in 1862. It is Hong Kong's first public utility and one of the
+largest energy suppliers in Hong Kong. The company provides energy solutions to
+homes and businesses. Its Hong Kong services include gas production and
+distribution, gas and appliance sales, and after-sales services.
+
+Delivering these services also requires a reliable supply of pipes, water
+heaters, appliances, and installation materials. These items support household
+services and large projects. The associated material flows create a substantial
+inventory and logistics planning requirement alongside Towngas's core gas
+operations.
+
+Through repeated discussions with Towngas, the HKUST team identified a specific
+planning challenge. Inbound containers carry multiple SKUs, while local storage
+space and daily receiving capacity are limited. The cargo terminal offers a
+free-storage period that can act as an upstream inventory buffer. The idea is
+operationally sound, but its daily implementation requires more than manual
+adjustment. Container release, inventory placement, confirmed orders, random
+demand, and future capacity must be coordinated across time.
+
+The research contribution is a multi-period optimisation method that jointly
+decides when inventory should enter the local network and where it should be
+positioned. The algorithm was developed and tested using Towngas operational
+data. A preliminary decision-support application was also prepared for company
+review and testing.
+
+## Public repository scope
+
+The public implementation retains the general research method. It represents an
+upstream cargo terminal, two anonymous internal warehouses, and an optional paid
+external-storage node. Every input in this repository is synthetic. No Towngas
+operational data, location names, contractual rates, capacity figures, internal
+parameters, or production code are included. The numerical results are
 illustrative and must not be interpreted as realised industry savings.
 
-## Problem
+## Industry problem and research motivation
 
-Inbound containers contain multiple SKUs. A planner must decide when each
-container should leave the cargo terminal and where its contents should be
-positioned. The decision must use the terminal's free-storage period without
-creating excessive pressure at the internal warehouses. It must also satisfy
-confirmed orders and respond to random daily demand under storage, receiving,
-and transfer-capacity limits.
+A planner must decide when each multi-SKU container should leave the cargo
+terminal and where its contents should be positioned. The decision should use
+the terminal's free-storage period without creating excessive pressure at the
+internal warehouses. It must also satisfy confirmed orders and respond to
+random daily demand under storage, receiving, and transfer-capacity limits.
 
-A short-sighted policy may postpone collection because the terminal is still
-free today. It can then encounter a future demand peak that exceeds daily
-receiving capacity. The rolling-horizon method coordinates today's actions with
-the confirmed order book over several future days.
+A short-sighted policy can postpone collection because the terminal is free
+today. It may then encounter a future demand peak that exceeds daily receiving
+capacity. The rolling-horizon method coordinates today's actions with the
+confirmed order book over several future days.
 
 ## Method
 
