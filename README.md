@@ -3,10 +3,7 @@
 This repository accompanies an industry application developed by the Department
 of Industrial Engineering and Decision Analytics (IEDA) at The Hong Kong
 University of Science and Technology (HKUST). The work forms part of Theme-based
-Research Scheme Project T32-615/24-R. It demonstrates how Operations Research
-can translate a concrete enterprise logistics problem into a reproducible
-decision model.
-
+Research Scheme Project T32-615/24-R. 
 ## Project and industry partner
 
 [The Hong Kong and China Gas Company Limited (Towngas)](https://www.towngas.com/en/About-Us)
